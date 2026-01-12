@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Ágape 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .invitation-card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 500px;
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #c94b4b 0%, #4b134f 100%);
+            padding: 40px 30px;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        
+        .header::before {
+            content: "♥";
+            position: absolute;
+            font-size: 100px;
+            opacity: 0.1;
+            top: -20px;
+            right: 20px;
+        }
+        
+        .header h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+        
+        .header .subtitle {
+            font-size: 16px;
+            font-style: italic;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .verse {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 25px 0;
+            border-left: 4px solid #c94b4b;
+        }
+        
+        .verse p {
+            font-style: italic;
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+        
+        .verse span {
+            font-size: 14px;
+            color: #666;
+            font-weight: bold;
+        }
+        
+        .details {
+            margin: 30px 0;
+        }
+        
+        .detail-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 15px 0;
+            font-size: 18px;
+            color: #333;
+        }
+        
+        .detail-item strong {
+            color: #c94b4b;
+            margin-right: 8px;
+            font-size: 20px;
+        }
+        
+        .church-info {
+            background: #4b134f;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 10px;
+        }
+        
+        .church-info h3 {
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+        
+        .church-info p {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        
+        .footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .hearts {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px 0;
+        }
+        
+        .heart {
+            color: #c94b4b;
+            font-size: 24px;
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+        
+        .heart:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+        
+        .heart:nth-child(3) {
+            animation-delay: 0.6s;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.2);
+            }
+        }
+        
+        .cta {
+            background: linear-gradient(135deg, #c94b4b 0%, #4b134f 100%);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 30px;
+            display: inline-block;
+            margin-top: 20px;
+            font-weight: bold;
+            font-size: 18px;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(201, 75, 75, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="invitation-card">
+        <div class="header">
+            <h1>ÁGAPE 2026</h1>
+            <p class="subtitle">Celebrando el Amor Verdadero</p>
+        </div>
+        
+        <div class="content">
+            <div class="hearts">
+                <span class="heart">♥</span>
+                <span class="heart">♥</span>
+                <span class="heart">♥</span>
+            </div>
+            
+            <p style="font-size: 18px; color: #333; margin-bottom: 20px;">
+                ¡Estás cordialmente invitado!
+            </p>
+            
+            <div class="verse">
+                <p>"Amados, amémonos unos a otros; porque el amor es de Dios. Todo aquel que ama, es nacido de Dios, y conoce a Dios."</p>
+                <span>1 Juan 4:7</span>
+            </div>
+            
+            <div class="details">
+                <div class="detail-item">
+                    <strong>📅</strong> Viernes 13 de Febrero, 2026
+                </div>
+                <div class="detail-item">
+                    <strong>🕕</strong> 5:00 PM
+                </div>
+                <div class="detail-item">
+                    <strong>📍</strong> Calle Ignacio Flores Farias 1312, Jardín, 25903 Ramos Arizpe, Coah.<br>Enfrente del la ferretera "El Primo" 
+                </div>
+            </div>
+            
+            <p style="color: #666; line-height: 1.8; margin: 20px 0;">
+                Únete a nosotros para una noche especial donde celebraremos el amor incondicional de Dios, fortaleceremos nuestra comunidad y compartiremos juntos. Habrá mensaje, dinámicas, cena y mucha convivencia.
+            </p>
+            
+            <div class="cta">
+                ¡Te Esperamos!
+            </div>
+            
+            <div class="church-info">
+                <h3> IAFC </h3>
+                <p>Jovenes de la 2da Iglesia Apostólica de la Fe en Cristo Jesús</p>
+                <p style="margin-top: 10px; font-size: 13px;">Saltillo & Ramos Arizpe, Coahuila</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Para más información, contacta a tu líder de jóvenes</p>
+            <p style="margin-top: 5px;">¡No faltes! 💜</p>
+        </div>
+    </div>
+</body>
+</html>
